@@ -39,3 +39,6 @@
 
 - date: 2026-09-28
   content: Our paper [UniverSat](https://gastruc.github.io/universat) has been accepted to [NeurIPS 2026](https://neurips.cc/Conferences/2026)!
+
+- date: 2026-11-30
+  content: Our new preprint [GeoSelect](https://gastruc.github.io/geoselect) is on [arXiv](https://arxiv.org/abs/2611.41412)! Semantic curation of Earth observation archives, where pretraining on 1% of Major-TOM beats pretraining on all of it.

@@ -23,8 +23,7 @@ paper_title: "Less Is More: Semantic Curation of Earth Observation Data for Self
 paper_authors: "<a href=\"/\">Guillaume Astruc</a>, <a href=\"https://ngonthier.github.io/\">Nicolas Gonthier</a>, <a href=\"https://www.umr-lastig.fr/clement-mallet/\">Clement Mallet</a>, <a href=\"https://loiclandrieu.com/\">Loic Landrieu</a>"
 journal: arXiv preprint, 2026
 ---
-<!-- TODO before publishing: arXiv link (hero button + BibTeX),
-     author list and affiliations (copied from the previous version of this page). -->
+<!-- TODO before publishing: author list and affiliations (copied from the previous version of this page). -->
 <script>document.body.classList.add('gs-body'); document.documentElement.classList.add('gs-js');</script>
 
 <div class="gs-page">
@@ -56,8 +55,7 @@ journal: arXiv preprint, 2026
       </p>
       <p class="gs-affil">LASTIG, Univ Gustave Eiffel, IGN, ENSG &nbsp;|&nbsp; CNES &nbsp;|&nbsp; LIGM, ENPC, IP Paris</p>
       <div class="gs-btns">
-        <!-- TODO: arXiv link -->
-        <a class="gs-btn gs-btn-primary" href="#" target="_blank" rel="noopener">
+        <a class="gs-btn gs-btn-primary" href="https://arxiv.org/abs/2611.41412" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>Paper</a>
         <a class="gs-btn" href="https://github.com/gastruc/GeoSelect" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a>
@@ -611,13 +609,12 @@ journal: arXiv preprint, 2026
     <h2 class="gs-reveal">Cite this work</h2>
     <div class="gs-bib gs-reveal">
       <button class="gs-ghost gs-bib-copy" data-act="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy</span></button>
-      <!-- TODO: arXiv identifier -->
 <pre id="gs-bibtex">@article{astruc2026geoselect,
   title   = {Less Is More: Semantic Curation of Earth Observation Data
              for Self-Supervised Learning},
   author  = {Astruc, Guillaume and Gonthier, Nicolas and Mallet, Clement
              and Landrieu, Loic},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2611.41412},
   year    = {2026}
 }</pre>
     </div>
